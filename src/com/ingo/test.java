@@ -83,7 +83,7 @@ public static void main(String [] args){
     for(int i=0; i<n; i++){
         nums[i]=sc.nextInt();
     }
-    System.out.println("ente target :");
+    System.out.println("enter target :");
      int target =sc.nextInt();
     for(int i=0; i<n;i++){
         for(int j=i+1; j<n;j++){
